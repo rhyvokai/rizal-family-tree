@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Mercado-Rizal Family Tree</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="hero-header">
+    <div class="header-content">
+      <p class="subtitle">19th Century Calamba, Laguna</p>
+      <h1>The Mercado–Rizal Family Tree</h1>
+      <p class="instruction">Click on any portrait to read their historical chronicle</p>
+    </div>
+  </header>
+
+  <main class="tree-container">
+    <!-- Generation 1: Parents -->
+    <section class="generation-section">
+      <h2 class="generation-title">The Parents</h2>
+      <div class="parents-grid" id="parents-container"></div>
+    </section>
+
+    <div class="tree-connector" aria-hidden="true">
+      <div class="vertical-line"></div>
+      <div class="horizontal-bar"></div>
+    </div>
+
+    <!-- Generation 2: The 11 Children -->
+    <section class="generation-section">
+      <h2 class="generation-title">The Eleven Children (In Birth Order)</h2>
+      <div class="children-grid" id="children-container"></div>
+    </section>
+  </main>
+
+  <!-- Interactive Chronicle Modal -->
+  <div id="chronicle-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-name">
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="modal-card">
+      <button class="close-btn" id="close-modal" aria-label="Close chronicle">&times;</button>
+      <div class="modal-body">
+        <div class="modal-image-wrapper">
+          <img id="modal-img" src="/images" alt="" />
+          <span id="modal-badge" class="role-badge"></span>
+        </div>
+        <div class="modal-info">
+          <p id="modal-years" class="years-text"></p>
+          <h2 id="modal-name"></h2>
+          <p id="modal-nickname" class="nickname-text"></p>
+          <hr class="divider" />
+          <div id="modal-chronicle" class="chronicle-text"></div>
+          <div class="modal-meta">
+            <p><strong>Spouse:</strong> <span id="modal-spouse"></span></p>
+            <p><strong>Notable Legacy:</strong> <span id="modal-legacy"></span></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>Interactive Historical Archive &bull; The Family of Dr. José Protacio Rizal</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
